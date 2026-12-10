@@ -1,0 +1,8 @@
+"""Настройки генераторов и замеров."""
+
+ELEMENTS_PER_SWAP = 100
+DUPLICATE_VALUES = (0, 1, 2, 3, 4)
+
+BENCHMARK_SIZES = (100, 1_000, 10_000)
+BENCHMARK_REPEATS = 5
+BENCHMARK_SEED = 42
